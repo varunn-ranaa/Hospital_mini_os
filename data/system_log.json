@@ -1,0 +1,604 @@
+{
+  "logs": [
+    {
+      "timestamp": "2025-11-09T18:54:00.750145",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Nurse 1 process"
+    },
+    {
+      "timestamp": "2025-11-09T18:54:01.976331",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Nurse 1 process"
+    },
+    {
+      "timestamp": "2025-11-09T18:54:03.057359",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Pharmacist process"
+    },
+    {
+      "timestamp": "2025-11-09T18:54:04.259450",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Pharmacist process"
+    },
+    {
+      "timestamp": "2025-11-09T18:54:06.489286",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Process Monitor process"
+    },
+    {
+      "timestamp": "2025-11-09T19:11:16.782046",
+      "type": "SYSTEM_START",
+      "process": "OS",
+      "description": "Hospital Mini OS started"
+    },
+    {
+      "timestamp": "2025-11-09T19:11:22.181514",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Process Monitor process"
+    },
+    {
+      "timestamp": "2025-11-09T19:13:32.191811",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Nurse 1 process"
+    },
+    {
+      "timestamp": "2025-11-09T19:13:34.951381",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Nurse 2 process"
+    },
+    {
+      "timestamp": "2025-11-09T19:13:37.029244",
+      "type": "MONITOR_START",
+      "process": "Nurse_8156",
+      "description": "Started monitoring patient: Sam (ID: 5)"
+    },
+    {
+      "timestamp": "2025-11-09T19:14:00.968380",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Nurse 1 process"
+    },
+    {
+      "timestamp": "2025-11-09T19:14:02.137837",
+      "type": "MONITOR_STOP",
+      "process": "Nurse_8156",
+      "description": "Stopped monitoring patient: Sam"
+    },
+    {
+      "timestamp": "2025-11-09T19:14:02.155790",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Nurse 2 process"
+    },
+    {
+      "timestamp": "2025-11-09T19:14:13.121970",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Nurse 1 process"
+    },
+    {
+      "timestamp": "2025-11-09T19:14:16.406359",
+      "type": "MONITOR_START",
+      "process": "Nurse_5351",
+      "description": "Started monitoring patient: Tom (ID: 9)"
+    },
+    {
+      "timestamp": "2025-11-09T19:14:22.086469",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Nurse 2 process"
+    },
+    {
+      "timestamp": "2025-11-09T19:14:28.162761",
+      "type": "MONITOR_START",
+      "process": "Nurse_5684",
+      "description": "Started monitoring patient: Karan (ID: 11)"
+    },
+    {
+      "timestamp": "2025-11-09T19:14:59.104326",
+      "type": "MONITOR_STOP",
+      "process": "Nurse_5351",
+      "description": "Stopped monitoring patient: Tom"
+    },
+    {
+      "timestamp": "2025-11-09T19:14:59.122550",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Nurse 1 process"
+    },
+    {
+      "timestamp": "2025-11-09T19:15:01.252484",
+      "type": "MONITOR_STOP",
+      "process": "Nurse_5684",
+      "description": "Stopped monitoring patient: Karan"
+    },
+    {
+      "timestamp": "2025-11-09T19:15:01.284202",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Nurse 2 process"
+    },
+    {
+      "timestamp": "2025-11-09T19:15:52.513430",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Doctor process"
+    },
+    {
+      "timestamp": "2025-11-09T19:15:59.448214",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Doctor process"
+    },
+    {
+      "timestamp": "2025-11-09T19:16:01.534295",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Receptionist process"
+    },
+    {
+      "timestamp": "2025-11-09T19:16:04.601813",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Receptionist process"
+    },
+    {
+      "timestamp": "2025-11-09T19:18:25.406477",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Doctor process"
+    },
+    {
+      "timestamp": "2025-11-09T19:18:28.362231",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Nurse 1 process"
+    },
+    {
+      "timestamp": "2025-11-09T19:18:29.564285",
+      "type": "MONITOR_START",
+      "process": "Nurse_5822",
+      "description": "Started monitoring patient: Sam (ID: 5)"
+    },
+    {
+      "timestamp": "2025-11-09T19:18:34.428958",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Nurse 2 process"
+    },
+    {
+      "timestamp": "2025-11-09T19:18:37.415959",
+      "type": "MONITOR_START",
+      "process": "Nurse_3766",
+      "description": "Started monitoring patient: Karan (ID: 11)"
+    },
+    {
+      "timestamp": "2025-11-09T19:18:40.432098",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Pharmacist process"
+    },
+    {
+      "timestamp": "2025-11-09T19:18:43.496213",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Receptionist process"
+    },
+    {
+      "timestamp": "2025-11-09T19:20:06.359508",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Process Monitor process"
+    },
+    {
+      "timestamp": "2025-11-09T19:25:09.463669",
+      "type": "SYSTEM_START",
+      "process": "OS",
+      "description": "Hospital Mini OS started"
+    },
+    {
+      "timestamp": "2025-11-09T19:25:11.451696",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Process Monitor process"
+    },
+    {
+      "timestamp": "2025-11-09T19:36:59.005212",
+      "type": "SYSTEM_START",
+      "process": "OS",
+      "description": "Hospital Mini OS started"
+    },
+    {
+      "timestamp": "2025-11-09T19:37:00.291126",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Process Monitor process"
+    },
+    {
+      "timestamp": "2025-11-09T19:37:17.379800",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Doctor process"
+    },
+    {
+      "timestamp": "2025-11-09T19:37:50.321763",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Process Monitor process"
+    },
+    {
+      "timestamp": "2025-11-09T19:37:52.041216",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Doctor process"
+    },
+    {
+      "timestamp": "2025-11-09T19:38:41.474259",
+      "type": "SYSTEM_START",
+      "process": "OS",
+      "description": "Hospital Mini OS started"
+    },
+    {
+      "timestamp": "2025-11-09T19:39:42.264130",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Process Monitor process"
+    },
+    {
+      "timestamp": "2025-11-09T19:41:10.781581",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Process Monitor process"
+    },
+    {
+      "timestamp": "2025-11-09T20:03:00.491846",
+      "type": "SYSTEM_START",
+      "process": "OS",
+      "description": "Hospital Mini OS started"
+    },
+    {
+      "timestamp": "2025-11-09T20:03:19.105098",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Process Monitor process"
+    },
+    {
+      "timestamp": "2025-11-09T20:04:07.028617",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Process Monitor process"
+    },
+    {
+      "timestamp": "2025-11-11T21:00:48.236860",
+      "type": "SYSTEM_START",
+      "process": "OS",
+      "description": "Hospital Mini OS started"
+    },
+    {
+      "timestamp": "2025-11-11T21:00:53.675830",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Receptionist process"
+    },
+    {
+      "timestamp": "2025-11-11T21:01:18.562248",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Receptionist process"
+    },
+    {
+      "timestamp": "2025-11-11T21:01:19.832152",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Doctor process"
+    },
+    {
+      "timestamp": "2025-11-11T21:01:41.636608",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Doctor process"
+    },
+    {
+      "timestamp": "2025-11-11T21:01:46.094042",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Nurse 1 process"
+    },
+    {
+      "timestamp": "2025-11-11T21:01:52.681404",
+      "type": "MONITOR_START",
+      "process": "Nurse_6586",
+      "description": "Started monitoring patient: Tom (ID: 9)"
+    },
+    {
+      "timestamp": "2025-11-11T21:02:12.006472",
+      "type": "MONITOR_STOP",
+      "process": "Nurse_6586",
+      "description": "Stopped monitoring patient: Tom"
+    },
+    {
+      "timestamp": "2025-11-11T21:02:19.838596",
+      "type": "MONITOR_START",
+      "process": "Nurse_6586",
+      "description": "Started monitoring patient: Karan (ID: 11)"
+    },
+    {
+      "timestamp": "2025-11-11T21:02:24.189255",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Nurse 2 process"
+    },
+    {
+      "timestamp": "2025-11-11T21:02:29.767563",
+      "type": "MONITOR_START",
+      "process": "Nurse_7232",
+      "description": "Started monitoring patient: Riya (ID: 14)"
+    },
+    {
+      "timestamp": "2025-11-11T21:02:32.846163",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Nurse 3 process"
+    },
+    {
+      "timestamp": "2025-11-11T21:02:43.344538",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Pharmacist process"
+    },
+    {
+      "timestamp": "2025-11-11T21:02:52.934495",
+      "type": "MEDICINE_UPDATE",
+      "process": "Pharmacist",
+      "description": "Marked Riya as DISPENSED"
+    },
+    {
+      "timestamp": "2025-11-11T21:02:53.739097",
+      "type": "MEDICINE_UPDATE",
+      "process": "Pharmacist",
+      "description": "Marked Riya as READY"
+    },
+    {
+      "timestamp": "2025-11-11T21:02:56.273317",
+      "type": "MEDICINE_UPDATE",
+      "process": "Pharmacist",
+      "description": "Marked Riya as DISPENSED"
+    },
+    {
+      "timestamp": "2025-11-11T21:03:02.294358",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Receptionist process"
+    },
+    {
+      "timestamp": "2025-11-11T21:03:23.292272",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Nurse 4 process"
+    },
+    {
+      "timestamp": "2025-11-11T21:03:25.589528",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Doctor process"
+    },
+    {
+      "timestamp": "2025-11-11T21:03:36.065923",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Process Monitor process"
+    },
+    {
+      "timestamp": "2025-11-16T18:45:45.001603",
+      "type": "SYSTEM_START",
+      "process": "OS",
+      "description": "Hospital Mini OS started"
+    },
+    {
+      "timestamp": "2025-11-16T18:51:26.355582",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Receptionist process"
+    },
+    {
+      "timestamp": "2025-11-16T18:51:48.844098",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Doctor process"
+    },
+    {
+      "timestamp": "2025-11-16T18:52:47.882123",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Nurse 1 process"
+    },
+    {
+      "timestamp": "2025-11-16T18:53:06.235023",
+      "type": "MONITOR_START",
+      "process": "Nurse_5141",
+      "description": "Started monitoring patient: eddy (ID: 16)"
+    },
+    {
+      "timestamp": "2025-11-16T18:53:24.848266",
+      "type": "MONITOR_STOP",
+      "process": "Nurse_5141",
+      "description": "Stopped monitoring patient: eddy"
+    },
+    {
+      "timestamp": "2025-11-16T18:53:27.236139",
+      "type": "MONITOR_START",
+      "process": "Nurse_5141",
+      "description": "Started monitoring patient: eddy (ID: 16)"
+    },
+    {
+      "timestamp": "2025-11-16T18:53:30.823627",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Nurse 2 process"
+    },
+    {
+      "timestamp": "2025-11-16T18:53:35.509888",
+      "type": "MONITOR_START",
+      "process": "Nurse_5632",
+      "description": "Started monitoring patient: Karan (ID: 11)"
+    },
+    {
+      "timestamp": "2025-11-16T18:53:39.747085",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Nurse 3 process"
+    },
+    {
+      "timestamp": "2025-11-16T18:53:55.276420",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Pharmacist process"
+    },
+    {
+      "timestamp": "2025-11-16T18:54:10.526843",
+      "type": "MEDICINE_UPDATE",
+      "process": "Pharmacist",
+      "description": "Marked eddy as DISPENSED"
+    },
+    {
+      "timestamp": "2025-11-16T18:54:56.517861",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Process Monitor process"
+    },
+    {
+      "timestamp": "2025-11-16T18:55:48.991828",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Process Monitor process"
+    },
+    {
+      "timestamp": "2025-11-17T06:59:00.398275",
+      "type": "SYSTEM_START",
+      "process": "OS",
+      "description": "Hospital Mini OS started"
+    },
+    {
+      "timestamp": "2025-11-17T07:41:29.679157",
+      "type": "SYSTEM_RESET",
+      "process": "OS",
+      "description": "System reset completed"
+    },
+    {
+      "timestamp": "2025-11-17T14:14:54.748143",
+      "type": "SYSTEM_START",
+      "process": "OS",
+      "description": "Hospital Mini OS started"
+    },
+    {
+      "timestamp": "2025-11-17T14:56:32.009753",
+      "type": "SYSTEM_START",
+      "process": "OS",
+      "description": "Hospital Mini OS started"
+    },
+    {
+      "timestamp": "2025-11-17T15:00:05.621715",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Receptionist process"
+    },
+    {
+      "timestamp": "2025-11-17T15:00:06.957860",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Receptionist process"
+    },
+    {
+      "timestamp": "2025-11-17T15:10:36.116999",
+      "type": "SYSTEM_START",
+      "process": "OS",
+      "description": "Hospital Mini OS started"
+    },
+    {
+      "timestamp": "2025-11-17T15:15:05.096189",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Pharmacist process"
+    },
+    {
+      "timestamp": "2025-11-17T15:15:13.690073",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Process Monitor process"
+    },
+    {
+      "timestamp": "2025-11-17T15:16:00.166286",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Process Monitor process"
+    },
+    {
+      "timestamp": "2025-11-17T15:16:06.642408",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Pharmacist process"
+    },
+    {
+      "timestamp": "2025-11-17T15:16:08.653268",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Receptionist process"
+    },
+    {
+      "timestamp": "2025-11-17T15:16:12.897303",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Receptionist process"
+    },
+    {
+      "timestamp": "2025-11-18T09:50:17.686867",
+      "type": "SYSTEM_START",
+      "process": "OS",
+      "description": "Hospital Mini OS started"
+    },
+    {
+      "timestamp": "2025-11-18T09:50:19.912505",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Receptionist process"
+    },
+    {
+      "timestamp": "2025-11-18T09:50:23.324002",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Receptionist process"
+    },
+    {
+      "timestamp": "2025-11-18T09:50:24.402608",
+      "type": "PROCESS_CREATION",
+      "process": "OS",
+      "description": "Started Nurse 1 process"
+    },
+    {
+      "timestamp": "2025-11-18T09:50:27.338854",
+      "type": "MONITOR_START",
+      "process": "Nurse_5863",
+      "description": "Started monitoring patient: raj (ID: 8)"
+    },
+    {
+      "timestamp": "2025-11-18T09:50:30.472996",
+      "type": "MONITOR_STOP",
+      "process": "Nurse_5863",
+      "description": "Stopped monitoring patient: raj"
+    },
+    {
+      "timestamp": "2025-11-18T09:50:30.491853",
+      "type": "PROCESS_TERMINATION",
+      "process": "OS",
+      "description": "Terminated Nurse 1 process"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "patients": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "age": 45,
+      "gender": "Male",
+      "symptoms": "Fever and headache",
+      "status": "Medication Dispensed",
+      "vitals": {
+        "heart_rate": 85,
+        "temperature": 99.1,
+        "blood_pressure": "125/82"
+      },
+      "diagnosis": "Viral fever",
+      "prescription": "Paracetamol 500mg, 3 times daily for 3 days",
+      "registered_at": "2024-01-01T10:00:00",
+      "diagnosed_at": "2024-01-01T10:30:00",
+      "medicine_dispensed": true,
+      "dispensed_at": "2025-11-07T16:27:29.118842"
+    },
+    {
+      "id": 2,
+      "name": "John",
+      "age": 20,
+      "gender": "Male",
+      "symptoms": "High fever",
+      "status": "Medication Dispensed",
+      "vitals": {
+        "heart_rate": 72,
+        "temperature": 98.6,
+        "blood_pressure": "120/80"
+      },
+      "prescription": "Blood Test",
+      "registered_at": "2025-10-15T19:45:44.836655",
+      "diagnosis": "Maleria",
+      "diagnosed_at": "2025-10-15T19:47:17.168723",
+      "medicine_dispensed": true,
+      "dispensed_at": "2025-11-07T16:27:33.370237"
+    },
+    {
+      "id": 3,
+      "name": "Jack",
+      "age": 30,
+      "gender": "Male",
+      "symptoms": "Viral fever",
+      "status": "Medication Dispensed",
+      "vitals": {
+        "heart_rate": 72,
+        "temperature": 98.6,
+        "blood_pressure": "120/80"
+      },
+      "prescription": "Paracetamol 500mg, 3 times daily",
+      "registered_at": "2025-10-15T20:08:15.180245",
+      "diagnosis": "infection",
+      "diagnosed_at": "2025-10-15T20:09:23.246361",
+      "medicine_dispensed": false,
+      "dispensed_at": "2025-11-07T16:27:34.379259"
+    },
+    {
+      "id": 4,
+      "name": "Ravi",
+      "age": 25,
+      "gender": "Male",
+      "symptoms": "Headache & Vomit",
+      "status": "Medication Dispensed",
+      "vitals": {
+        "heart_rate": 72,
+        "temperature": 98.6,
+        "blood_pressure": "120/80"
+      },
+      "prescription": "Medicine A",
+      "registered_at": "2025-10-15T21:35:40.848640",
+      "diagnosis": "viral fever",
+      "diagnosed_at": "2025-10-15T21:38:56.412541",
+      "medicine_dispensed": true,
+      "dispensed_at": "2025-11-07T16:27:35.269929"
+    },
+    {
+      "id": 5,
+      "name": "Sam",
+      "age": 21,
+      "gender": "Female",
+      "symptoms": "Headache",
+      "status": "Diagnosed",
+      "vitals": {
+        "heart_rate": 72,
+        "temperature": 98.6,
+        "blood_pressure": "120/80"
+      },
+      "prescription": "Medicine A twice a day",
+      "registered_at": "2025-10-16T09:36:33.092398",
+      "diagnosis": "Fever",
+      "diagnosed_at": "2025-11-07T15:55:28.931275",
+      "medicine_dispensed": false,
+      "dispensed_at": "2025-11-07T16:56:40.634496"
+    },
+    {
+      "id": 6,
+      "name": "Aurthor",
+      "age": 40,
+      "gender": "Male",
+      "symptoms": "Knee Pain",
+      "status": "Medication Dispensed",
+      "vitals": {
+        "heart_rate": 72,
+        "temperature": 98.6,
+        "blood_pressure": "120/80"
+      },
+      "prescription": "Medicine",
+      "registered_at": "2025-10-16T10:01:07.691323",
+      "diagnosis": "Viral",
+      "diagnosed_at": "2025-10-16T10:25:37.253415",
+      "medicine_dispensed": true,
+      "dispensed_at": "2025-11-07T16:27:36.439766"
+    },
+    {
+      "id": 7,
+      "name": "Zeus",
+      "age": 20,
+      "gender": "Male",
+      "symptoms": "Bachache",
+      "status": "Medication Dispensed",
+      "vitals": {
+        "heart_rate": 72,
+        "temperature": 98.6,
+        "blood_pressure": "120/80"
+      },
+      "prescription": "klad",
+      "registered_at": "2025-10-16T10:11:21.013836",
+      "diagnosis": "Heac",
+      "diagnosed_at": "2025-11-07T16:19:34.477093",
+      "medicine_dispensed": true,
+      "dispensed_at": "2025-11-07T16:27:50.436929"
+    },
+    {
+      "id": 8,
+      "name": "raj",
+      "age": 15,
+      "gender": "Male",
+      "symptoms": "fever",
+      "status": "Diagnosed",
+      "vitals": {
+        "heart_rate": 72,
+        "temperature": 98.6,
+        "blood_pressure": "120/80"
+      },
+      "prescription": "medice A",
+      "registered_at": "2025-10-16T11:04:54.060116",
+      "diagnosis": "Viral",
+      "diagnosed_at": "2025-10-16T11:05:46.156320",
+      "medicine_dispensed": false,
+      "dispensed_at": "2025-11-07T17:04:13.955279"
+    },
+    {
+      "id": 9,
+      "name": "Tom",
+      "age": 19,
+      "gender": "Male",
+      "symptoms": "Fever",
+      "status": "Diagnosed",
+      "vitals": {
+        "heart_rate": 72,
+        "temperature": 98.6,
+        "blood_pressure": "120/80"
+      },
+      "prescription": "Blood Test PAC",
+      "registered_at": "2025-11-07T16:33:53.236152",
+      "diagnosis": "High fever, vomit",
+      "diagnosed_at": "2025-11-07T16:35:06.990621"
+    },
+    {
+      "id": 10,
+      "name": "Jerry",
+      "age": 32,
+      "gender": "Female",
+      "symptoms": "Vomit",
+      "status": "Medication Dispensed",
+      "vitals": {
+        "heart_rate": 72,
+        "temperature": 98.6,
+        "blood_pressure": "120/80"
+      },
+      "prescription": "Blood Test STI",
+      "registered_at": "2025-11-07T16:48:59.033634",
+      "diagnosis": "Stomach infection",
+      "diagnosed_at": "2025-11-07T16:50:02.136477",
+      "medicine_dispensed": true,
+      "dispensed_at": "2025-11-07T17:04:13.282062"
+    },
+    {
+      "id": 11,
+      "name": "Karan",
+      "age": 28,
+      "gender": "Male",
+      "symptoms": "Cough",
+      "status": "Diagnosed",
+      "vitals": {
+        "heart_rate": 72,
+        "temperature": 98.6,
+        "blood_pressure": "120/80"
+      },
+      "prescription": "Lung Test",
+      "registered_at": "2025-11-07T16:57:05.911306",
+      "diagnosis": "Lung Blockage",
+      "diagnosed_at": "2025-11-07T16:57:41.562221",
+      "medicine_dispensed": false,
+      "dispensed_at": "2025-11-07T17:04:12.311645"
+    },
+    {
+      "id": 12,
+      "name": "Anu",
+      "age": 12,
+      "gender": "Female",
+      "symptoms": "cough",
+      "status": "Diagnosed",
+      "vitals": {
+        "heart_rate": 72,
+        "temperature": 98.6,
+        "blood_pressure": "120/80"
+      },
+      "prescription": "Paracetamol 200mg",
+      "registered_at": "2025-11-07T17:04:39.639914",
+      "diagnosis": "High Fever",
+      "diagnosed_at": "2025-11-07T17:05:18.408393",
+      "medicine_dispensed": false,
+      "dispensed_at": "2025-11-07T19:33:42.237313"
+    },
+    {
+      "id": 13,
+      "name": "Bum",
+      "age": 18,
+      "gender": "Male",
+      "symptoms": "Irritation in eyes",
+      "status": "Medication Dispensed",
+      "vitals": {
+        "heart_rate": 72,
+        "temperature": 98.6,
+        "blood_pressure": "120/80"
+      },
+      "prescription": "eye drop",
+      "registered_at": "2025-11-07T17:25:23.027588",
+      "diagnosis": "Illergic eyes",
+      "diagnosed_at": "2025-11-07T17:25:51.268383",
+      "medicine_dispensed": true,
+      "dispensed_at": "2025-11-07T17:26:06.832461"
+    },
+    {
+      "id": 14,
+      "name": "Riya",
+      "age": 19,
+      "gender": "Female",
+      "symptoms": "headache",
+      "status": "Medication Dispensed",
+      "vitals": {
+        "heart_rate": 72,
+        "temperature": 98.6,
+        "blood_pressure": "120/80"
+      },
+      "prescription": "meadicine P",
+      "registered_at": "2025-11-07T18:17:24.122872",
+      "diagnosis": "fever",
+      "diagnosed_at": "2025-11-07T18:17:47.463636",
+      "medicine_dispensed": true,
+      "dispensed_at": "2025-11-11T21:02:56.260324"
+    },
+    {
+      "id": 15,
+      "name": "Osii",
+      "age": 20,
+      "gender": "Female",
+      "symptoms": "Stomache",
+      "status": "Diagnosed",
+      "vitals": {
+        "heart_rate": 72,
+        "temperature": 98.6,
+        "blood_pressure": "120/80"
+      },
+      "prescription": "Test",
+      "registered_at": "2025-11-07T18:37:29.629436",
+      "diagnosis": "Infection",
+      "diagnosed_at": "2025-11-07T18:37:50.883524",
+      "medicine_dispensed": false,
+      "dispensed_at": "2025-11-07T18:38:03.652442"
+    },
+    {
+      "id": 16,
+      "name": "eddy",
+      "age": 12,
+      "gender": "Male",
+      "symptoms": "vomit",
+      "status": "Medication Dispensed",
+      "vitals": {
+        "heart_rate": 72,
+        "temperature": 98.6,
+        "blood_pressure": "120/80"
+      },
+      "prescription": "paracetamol 200mg",
+      "registered_at": "2025-11-16T18:51:44.817107",
+      "diagnosis": "High Fever",
+      "diagnosed_at": "2025-11-16T18:52:45.112688",
+      "medicine_dispensed": true,
+      "dispensed_at": "2025-11-16T18:54:10.510741"
+    }
+  ],
+  "next_id": 17
+}
